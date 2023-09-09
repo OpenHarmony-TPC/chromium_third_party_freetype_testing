@@ -10,25 +10,65 @@
         <filefilterlist>
             <filefilter name="defaultPolicyFilter"
                 desc="Filters for compatibility,license header policies">
-                <filteritem type="filepath" name="third_party/llvm-10.0/llvm/include/llvm/Support/LICENSE.TXT"
-                    desc="" />
-                <filteritem type="filepath" name="third_party/SPIRV-Tools/BUILD.bazel"
-                    desc="" />
-                <filteritem type="filepath" name="third_party/llvm-subzero/LICENSE.TXT"
-                    desc="" />
-                <filteritem type="filepath" name="third_party/subzero/LICENSE.TXT"
-                    desc="" />
-                <filteritem type="filepath" name="third_party/subzero/bloat/README.chromium"
-                    desc="" />
-                <filteritem type="filepath" name="third_party/llvm-10.0/Android.bp"
-                    desc="" />
-                <filteritem type="filepath" name="third_party/SPIRV-Headers/BUILD.bazel"
-                    desc="" />
                 <filteritem type="filepath" name="README.OpenSource"
                     desc="" />
                 </filefilter>
                 <filefilter name="defaultFilter">
                 <filteritem type="filepath" name="README.OpenSource"
+                    desc="" />
+                <filteritem type="filepath" name=".*integer-overflow"
+                    desc="" />
+                <filteritem type="filepath" name=".*dereference"
+                    desc="" />
+                <filteritem type="filepath" name=".*timeout"
+                    desc="" />
+                <filteritem type="filepath" name=".*ttf"
+                    desc="" />
+                <filteritem type="filepath" name=".*overflow"
+                    desc="" />
+                <filteritem type="filepath" name=".*pcf"
+                    desc="" />
+                <filteritem type="filepath" name=".*tar"
+                    desc="" />
+                <filteritem type="filepath" name=".*bz2"
+                    desc="" />
+                <filteritem type="filepath" name=".*woff"
+                    desc="" />
+                <filteritem type="filepath" name=".*read"
+                    desc="" />
+                <filteritem type="filepath" name=".*otf"
+                    desc="" />
+                <filteritem type="filepath" name=".*leak"
+                    desc="" />
+                <filteritem type="filepath" name=".*pfb"
+                    desc="" />
+                <filteritem type="filepath" name=".*write"
+                    desc="" />
+                <filteritem type="filepath" name=".*assert"
+                    desc="" />
+                <filteritem type="filepath" name=".*dfont"
+                    desc="" />
+                <filteritem type="filepath" name=".*memory"
+                    desc="" />
+                <filteritem type="filepath" name=".*exception"
+                    desc="" />
+                <filteritem type="filepath" name=".*shift"
+                    desc="" />
+                <filteritem type="filepath" name=".*free"
+                    desc="" />
+                <filteritem type="filepath" name=".*underflow"
+                    desc="" />
+                <filteritem type="filepath" name=".*gz"
+                    desc="" />
+                <filteritem type="filepath" name=".*bin"
+                    desc="" />
+                <filteritem type="filepath" name=".*fnt"
+                    desc="" />
+                <filteritem type="filepath" name=".*fon"
+                    desc="" />
+                <filteritem type="filepath" name=".*abrt"
+                    desc="" />
+                 <filteritem type="filepath" name=".*Z"
                     desc="" />
             </filefilter> 
         </filefilterlist>

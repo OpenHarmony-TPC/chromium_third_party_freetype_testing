@@ -1,6 +1,6 @@
 [
     {
-        "Name": "chromium_third_party_freetype_testing",                   # 上游开源软件名全称
+        "Name": "freetype_testing",                   # 上游开源软件名全称
         "License": "FTL"        # 上游开源软件中包含的许可证信息
         "License File": "LICENSE",    # 许可证所在文件路径
         "Version Number": "fe2eddae6176f75e2101289eeda22a5ff3d808ca",
@@ -8,7 +8,7 @@
         "Description": "FreeType字体库测试"           # 开源软件功能描述
     },
     {
-        "Name": "chromium_third_party_freetype_testing",                   # 上游开源软件名全称
+        "Name": "freetype_testing",                   # 上游开源软件名全称
         "License":"GPL-2.0-or-later"          # 上游开源软件中包含的许可证信息
         "License File": "LICENSE",    # 许可证所在文件路径
         "Version Number": "fe2eddae6176f75e2101289eeda22a5ff3d808ca",

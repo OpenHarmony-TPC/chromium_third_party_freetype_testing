@@ -8,13 +8,4 @@
         "Upstream URL": "https://chromium.googlesource.com/external/github.com/freetype/freetype2-testing.git@fe2eddae6176f75e2101289eeda22a5ff3d808ca",
         "Description": "FreeType字体库测试"
     }
-    {
-        "Name": "freetype_testing",
-        "License": "GPL-2.0-or-later",
-        "License File": "LICENSE",
-        "Version Number": "fe2eddae6176f75e2101289eeda22a5ff3d808ca",
-        "Owner": "huangjiewen2@huawei.com",
-        "Upstream URL": "https://chromium.googlesource.com/external/github.com/freetype/freetype2-testing.git@fe2eddae6176f75e2101289eeda22a5ff3d808ca",
-        "Description": "FreeType字体库测试"
-    }
 ]

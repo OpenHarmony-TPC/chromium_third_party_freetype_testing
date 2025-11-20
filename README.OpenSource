@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "freetype_testing",
+        "License": "GPL-2.0-only",
+        "License File": "LICENSE",
+        "Version Number": "7a69b1a2b028476f840ab7d4a2ffdfe4eb2c389f",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/freetype/freetype2-testing.git@7a69b1a2b028476f840ab7d4a2ffdfe4eb2c389f",
+        "Description": "FreeType字体库测试"
+    }
+]
